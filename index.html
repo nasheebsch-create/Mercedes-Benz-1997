@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مرسيدس-بنز 1997 | إرث الهندسة والفخامة الكلاسيكية</title>
+    <!-- استدعاء Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- استدعاء خطوط Cairo و Tajawal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'Tajawal', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: '#0A0B0E',
+                        charcoal: '#12151C',
+                        slateDark: '#1A1E29',
+                        silverMetal: '#C4CBD6',
+                        silverLight: '#E5E9F0',
+                        royalGold: '#D4AF37',
+                        goldHover: '#B59224',
+                    },
+                    boxShadow: {
+                        'gold-glow': '0 0 25px rgba(212, 175, 55, 0.2)',
+                        'silver-glow': '0 0 20px rgba(196, 203, 214, 0.1)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* تخصيص شريط التمرير وبعض التأثيرات البصرية */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A0B0E;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2A303D;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+        
+        .glass-panel {
+            background: rgba(18, 21, 28, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(196, 203, 214, 0.12);
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #AA8219 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .silver-gradient-text {
+            background: linear-gradient(135deg, #FFFFFF 0%, #C4CBD6 60%, #7E8794 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* حركة إبرة العداد */
+        .needle-transition {
+            transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+            transform-origin: 150px 150px;
+        }
+    </style>
+</head>
+<body class="bg-obsidian text-silverLight font-sans antialiased selection:bg-royalGold selection:text-obsidian overflow-x-hidden">
+
+    <!-- الشريط العلوي (Navbar) -->
+    <header class="fixed top-0 w-full z-40 glass-panel border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- الشعار -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <!-- نجمة مرسيدس الثلاثية SVG -->
+                    <div class="w-11 h-11 rounded-full bg-gradient-to-b from-slateDark to-obsidian border border-silverMetal/40 flex items-center justify-center shadow-silver-glow group-hover:border-royalGold transition-colors">
+                        <svg class="w-7 h-7 text-silverLight group-hover:text-royalGold transition-colors" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3">
+                            <circle cx="50" cy="50" r="44" />
+                            <path d="M50 6 L50 50 L12 72 M50 50 L88 72" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block text-lg font-extrabold tracking-wide text-white">مرسيدس-بنز <span class="text-royalGold">1997</span></span>
+                        <span class="block text-[11px] text-silverMetal tracking-wider">العصر الذهبي للهندسة الألمانية</span>
+                    </div>
+                </a>
+
+                <!-- روابط التنقل (سطح المكتب) -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-semibold">
+                    <a href="#models" class="text-silverMetal hover:text-royalGold transition-colors">طرازات 1997</a>
+                    <a href="#compare" class="text-silverMetal hover:text-royalGold transition-colors">المقارنة التفاعلية</a>
+                    <a href="#innovations" class="text-silverMetal hover:text-royalGold transition-colors">الابتكارات الهندسية</a>
+                    <a href="#cockpit" class="text-silverMetal hover:text-royalGold transition-colors">مقصورة القيادة</a>
+                    <a href="#consultation" class="px-5 py-2.5 rounded-xl bg-royalGold/10 border border-royalGold/40 text-royalGold hover:bg-royalGold hover:text-obsidian transition-all">استشارة اقتناء</a>
+                </nav>
+
+                <!-- زر القائمة للجوال -->
+                <button id="mobileMenuBtn" class="md:hidden p-2.5 rounded-xl bg-slateDark border border-white/10 text-silverLight hover:text-royalGold focus:outline-none" aria-label="القائمة">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- القائمة المنسدلة للجوال -->
+        <div id="mobileMenu" class="hidden md:hidden bg-charcoal border-b border-white/10 px-4 pt-2 pb-6 space-y-3">
+            <a href="#models" class="block py-2.5 px-4 rounded-xl hover:bg-slateDark text-silverLight font-semibold">طرازات 1997</a>
+            <a href="#compare" class="block py-2.5 px-4 rounded-xl hover:bg-slateDark text-silverLight font-semibold">المقارنة التفاعلية</a>
+            <a href="#innovations" class="block py-2.5 px-4 rounded-xl hover:bg-slateDark text-silverLight font-semibold">الابتكارات الهندسية</a>
+            <a href="#cockpit" class="block py-2.5 px-4 rounded-xl hover:bg-slateDark text-silverLight font-semibold">مقصورة القيادة</a>
+            <a href="#consultation" class="block py-2.5 px-4 rounded-xl bg-royalGold text-obsidian font-bold text-center">استشارة اقتناء كلاسيكي</a>
+        </div>
+    </header>
+
+    <!-- 1. الواجهة الرئيسية (Hero Section) -->
+    <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+        <!-- خلفية هندسية متدرجة -->
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute -top-24 right-1/4 w-96 h-96 bg-royalGold/10 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-1/4 w-[500px] h-[500px] bg-silverMetal/5 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- النصوص والعناوين -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-right">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slateDark border border-royalGold/30 text-royalGold text-xs font-bold tracking-wide">
+                        <span class="w-2 h-2 rounded-full bg-royalGold animate-pulse"></span>
+                        أرشيف شتوتغارت الكلاسيكي • إصدارات 1997
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight">
+                        <span class="silver-gradient-text">عندما صُنعت السيارات</span>
+                        <br>
+                        <span class="gold-gradient-text">لتدوم إلى الأبد</span>
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-silverMetal leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        استكشف عام 1997؛ الذروة الهندسية لمرسيدس-بنز حيث التقت الصلابة الميكانيكية الأسطورية مع بواكير الثورة الرقمية وأنظمة الأمان الذكية. حقبة أنجبت أسطورة <strong class="text-white">W140 الشبح</strong> وأيقونة <strong class="text-white">W210 ذات العيون الأربعة</strong>.
+                    </p>
+
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#models" class="px-7 py-3.5 rounded-xl bg-gradient-to-l from-royalGold to-goldHover text-obsidian font-extrabold text-sm sm:text-base shadow-gold-glow hover:scale-[1.02] transition-transform">
+                            استعراض أسطول 1997
+                        </a>
+                        <a href="#cockpit" class="px-7 py-3.5 rounded-xl bg-slateDark border border-silverMetal/30 text-white font-bold text-sm sm:text-base hover:border-royalGold hover:text-royalGold transition-colors flex items-center gap-2">
+                            <svg class="w-5 h-5 text-royalGold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                            تجربة المحرك التفاعلية
+                        </a>
+                    </div>
+                </div>
+
+                <!-- رسم توضيحي فني لسيارة مرسيدس كلاسيكية 1997 (SVG مخصص عالي الدقة) -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-3xl glass-panel p-6 sm:p-8 border border-royalGold/20 shadow-gold-glow">
+                        <div class="flex items-center justify-between text-xs text-silverMetal mb-4 border-b border-white/10 pb-3">
+                            <span class="font-bold text-royalGold">مخطط التصميم الهندسي • W140 / W210</span>
+                            <span class="font-mono">1997-STUTTGART</span>
+                        </div>
+                        
+                        <!-- رسم سيلويت كلاسيكي لمرسيدس مع شبكة أمامية ونجمة -->
+                        <div class="py-6 flex flex-col items-center justify-center">
+                            <svg viewBox="0 0 500 200" class="w-full h-auto drop-shadow-[0_10px_15px_rgba(212,175,55,0.2)]">
+                                <defs>
+                                    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#8A94A6"/>
+                                        <stop offset="50%" stop-color="#E5E9F0"/>
+                                        <stop offset="100%" stop-color="#757F91"/>
+                                    </linearGradient>
+                                    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#AA8219"/>
+                                        <stop offset="50%" stop-color="#F3E5AB"/>
+                                        <stop offset="100%" stop-color="#D4AF37"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- خط الأرضية الذهبي -->
+                                <line x1="20" y1="168" x2="480" y2="168" stroke="url(#goldAccent)" stroke-width="1.5" stroke-opacity="0.6"/>
+                                <!-- الهيكل الخارجي الكلاسيكي السيدان الفاخر -->
+                                <path d="M45 142 L48 118 Q52 105 75 100 L145 92 L195 54 Q215 44 255 44 L345 46 Q375 48 398 85 L442 94 Q462 98 465 118 L465 142 L435 145 A36 36 0 0 0 363 145 L145 145 A36 36 0 0 0 73 145 Z" 
+                                      fill="none" stroke="url(#bodyGrad)" stroke-width="3" stroke-linejoin="round"/>
+                                <!-- النوافذ الجانبية المميزة لجيل التسعينيات -->
+                                <path d="M162 90 L202 56 L268 56 L268 90 Z" fill="rgba(212, 175, 55, 0.08)" stroke="#C4CBD6" stroke-width="1.5"/>
+                                <path d="M278 56 L342 56 Q362 58 380 88 L278 90 Z" fill="rgba(212, 175, 55, 0.08)" stroke="#C4CBD6" stroke-width="1.5"/>
+                                <!-- خط الكتف الجانبي الكرومي -->
+                                <line x1="65" y1="108" x2="448" y2="106" stroke="url(#goldAccent)" stroke-width="1.5"/>
+                                <!-- نجمة مرسيدس البارزة على غطاء المحرك -->
+                                <circle cx="446" cy="84" r="7" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+                                <path d="M446 77 L446 84 L440 88 M446 84 L452 88" stroke="#D4AF37" stroke-width="1.3"/>
+                                <line x1="446" y1="91" x2="446" y2="95" stroke="#D4AF37" stroke-width="1.5"/>
+                                <!-- العجلة الخلفية -->
+                                <circle cx="109" cy="145" r="28" fill="#12151C" stroke="#C4CBD6" stroke-width="3"/>
+                                <circle cx="109" cy="145" r="18" fill="none" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="6 4"/>
+                                <circle cx="109" cy="145" r="6" fill="#D4AF37"/>
+                                <!-- العجلة الأمامية -->
+                                <circle cx="399" cy="145" r="28" fill="#12151C" stroke="#C4CBD6" stroke-width="3"/>
+                                <circle cx="399" cy="145" r="18" fill="none" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="6 4"/>
+                                <circle cx="399" cy="145" r="6" fill="#D4AF37"/>
+                            </svg>
+                        </div>
+
+                        <!-- إحصائيات سريعة أسفل المخطط -->
+                        <div class="grid grid-cols-3 gap-3 pt-4 border-t border-white/10 text-center">
+                            <div class="p-2.5 rounded-xl bg-obsidian/60">
+                                <span class="block text-xl sm:text-2xl font-black text-royalGold">12</span>
+                                <span class="text-[11px] text-silverMetal">أسطوانة V12 قمة الأداء</span>
+                            </div>
+                            <div class="p-2.5 rounded-xl bg-obsidian/60">
+                                <span class="block text-xl sm:text-2xl font-black text-white">0.27</span>
+                                <span class="text-[11px] text-silverMetal">معامل انسيابية الهواء Cd</span>
+                            </div>
+                            <div class="p-2.5 rounded-xl bg-obsidian/60">
+                                <span class="block text-xl sm:text-2xl font-black text-royalGold">5-G</span>
+                                <span class="text-[11px] text-silverMetal">ناقل حركة إلكتروني 722.6</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. قسم استعراض أبرز طرازات مرسيدس 1997 مع الفلترة -->
+    <section id="models" class="py-20 bg-charcoal/50 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-royalGold text-sm font-bold tracking-wider uppercase">الأسطول الكلاسيكي</span>
+                    <h2 class="text-3xl sm:text-4xl font-black text-white mt-1">أيقونات مرسيدس-بنز لعام 1997</h2>
+                    <p class="text-silverMetal text-sm sm:text-base mt-2 max-w-xl">اختر الفئة لاستكشاف المواصفات الميكانيكية الدقيقة والتفاصيل التاريخية لكل طراز.</p>
+                </div>
+
+                <!-- أزرار الفلترة التفاعلية -->
+                <div id="filterButtons" class="flex flex-wrap gap-2.5">
+                    <button data-filter="all" class="filter-btn active px-4 py-2.5 rounded-xl text-sm font-bold bg-royalGold text-obsidian transition-all">الكل (5)</button>
+                    <button data-filter="luxury" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-slateDark text-silverLight border border-white/10 hover:border-royalGold transition-all">سيدان فاخرة</button>
+                    <button data-filter="sport" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-slateDark text-silverLight border border-white/10 hover:border-royalGold transition-all">رياضية & AMG</button>
+                    <button data-filter="suv" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-slateDark text-silverLight border border-white/10 hover:border-royalGold transition-all">دفع رباعي</button>
+                </div>
+            </div>
+
+            <!-- شبكة بطاقات السيارات -->
+            <div id="modelsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- يتم تعبئة البطاقات ديناميكياً عبر JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. أداة المقارنة التفاعلية (Interactive Comparison Tool) -->
+    <section id="compare" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-royalGold text-sm font-bold tracking-wider">مقارنة المواصفات وجهاً لوجه</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-1">أداة المقارنة الهندسية 1997</h2>
+                <p class="text-silverMetal text-sm sm:text-base mt-2">قارن بين أي طرازين من مجموعة 1997 من حيث المحرك، التسارع، مستوى الفخامة، والقيمة السوقية الحالية لهواة الاقتناء.</p>
+            </div>
+
+            <div class="glass-panel rounded-3xl p-6 sm:p-10 border border-white/10 shadow-2xl">
+                <!-- قوائم اختيار السيارات -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+                    <div class="bg-obsidian/80 p-5 rounded-2xl border border-royalGold/30">
+                        <label for="carSelectA" class="block text-xs font-bold text-royalGold mb-2">الطراز الأول</label>
+                        <select id="carSelectA" class="w-full bg-slateDark text-white font-bold px-4 py-3 rounded-xl border border-white/15 focus:outline-none focus:border-royalGold">
+                            <!-- الخيارات تضاف برمجياً -->
+                        </select>
+                    </div>
+
+                    <div class="bg-obsidian/80 p-5 rounded-2xl border border-silverMetal/30">
+                        <label for="carSelectB" class="block text-xs font-bold text-silverMetal mb-2">الطراز الثاني</label>
+                        <select id="carSelectB" class="w-full bg-slateDark text-white font-bold px-4 py-3 rounded-xl border border-white/15 focus:outline-none focus:border-royalGold">
+                            <!-- الخيارات تضاف برمجياً -->
+                        </select>
+                    </div>
+                </div>
+
+                <!-- جدول ونتائج المقارنة التفاعلية -->
+                <div id="comparisonResult" class="space-y-6">
+                    <!-- يتم التحديث الفوري عند تغيير الاختيار -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. قسم الابتكارات الهندسية لعام 1997 -->
+    <section id="innovations" class="py-20 bg-charcoal/60 border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-royalGold text-sm font-bold tracking-wider">براءات اختراع شتوتغارت</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-1">ابتكارات سبقت عصرها في 1997</h2>
+                <p class="text-silverMetal text-sm sm:text-base mt-2">لم تكن مرسيدس 1997 مجرد فخامة تقليدية، بل مختبراً متنقلاً لأحدث تقنيات السلامة والراحة في العالم.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- ابتكار 1 -->
+                <div class="glass-panel p-6 rounded-2xl border border-white/10 hover:border-royalGold/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-royalGold/10 border border-royalGold/30 flex items-center justify-center text-royalGold mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-white mb-2">نظام مساعد الفرامل (BAS)</h3>
+                    <p class="text-sm text-silverMetal leading-relaxed">ابتكار عالمي حصري لمرسيدس في أواخر 1996/1997 يكتشف سرعة ضغط السائق على دواسة المكابح في حالات الطوارئ ويطبق أقصى قوة كبح تلقائياً لتقليص مسافة التوقف بنسبة تصل إلى 45%.</p>
+                </div>
+
+                <!-- ابتكار 2 -->
+                <div class="glass-panel p-6 rounded-2xl border border-white/10 hover:border-royalGold/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-royalGold/10 border border-royalGold/30 flex items-center justify-center text-royalGold mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-white mb-2">الثبات الإلكتروني (ESP)</h3>
+                    <p class="text-sm text-silverMetal leading-relaxed">توسع اعتماد نظام التحكم الإلكتروني بالثبات في طرازات S-Class و SL-Class لعام 1997، حيث يراقب زاوية المقود وانحراف المركبة ويكبح كل عجلة بشكل مستقل لمنع الانزلاق.</p>
+                </div>
+
+                <!-- ابتكار 3 -->
+                <div class="glass-panel p-6 rounded-2xl border border-white/10 hover:border-royalGold/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-royalGold/10 border border-royalGold/30 flex items-center justify-center text-royalGold mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-white mb-2">الزجاج المزدوج العازل (W140)</h3>
+                    <p class="text-sm text-silverMetal leading-relaxed">نوافذ جانبية مزدوجة الطبقات بسماكة هندسية تمنع الضوضاء الخارجية والتكثف الحراري، مما يجعل مقصورة الشبح W140 واحدة من أهدأ المقصورات في تاريخ صناعة السيارات.</p>
+                </div>
+
+                <!-- ابتكار 4 -->
+                <div class="glass-panel p-6 rounded-2xl border border-white/10 hover:border-royalGold/50 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-royalGold/10 border border-royalGold/30 flex items-center justify-center text-royalGold mb-5 group-hover:scale-110 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-white mb-2">ناقل الحركة الذكي 5G-Tronic</h3>
+                    <p class="text-sm text-silverMetal leading-relaxed">جيل 722.6 الإلكتروني ذو الـ 5 سرعات مع وضعيتي القيادة (W للشتاء والنعومة، و S للقيادة القياسية والرياضية)، والذي اشتهر بمتانته الميكانيكية الأسطورية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. محاكي مقصورة القيادة والأداء التفاعلي (Virtual Spec & Engine Experience) -->
+    <section id="cockpit" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-royalGold text-sm font-bold tracking-wider">محاكاة لوحة العدادات الكلاسيكية VDO</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-1">تجربة مقصورة 1997 التفاعلية</h2>
+                <p class="text-silverMetal text-sm sm:text-base mt-2">اختبر استجابة محركات مرسيدس 1997، بدّل بين وضعيات ناقل الحركة (W / S)، واضغط على دواسة الوقود لمراقبة عداد RPM والسرعة.</p>
+            </div>
+
+            <div class="glass-panel rounded-3xl p-6 sm:p-10 border border-royalGold/25 shadow-gold-glow">
+                <!-- شريط التحكم العلوي للمحاكي -->
+                <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b border-white/10">
+                    <div class="flex items-center gap-3">
+                        <label for="simEngineSelect" class="text-xs sm:text-sm font-bold text-silverMetal">اختر المحرك:</label>
+                        <select id="simEngineSelect" class="bg-slateDark text-white text-sm font-bold px-4 py-2.5 rounded-xl border border-white/15 focus:outline-none focus:border-royalGold">
+                            <option value="s600">S600 V12 (6.0L - 394 حصان)</option>
+                            <option value="c36">C36 AMG (3.6L - 280 حصان)</option>
+                            <option value="e320">E320 V6/I6 (3.2L - 224 حصان)</option>
+                        </select>
+                    </div>
+
+                    <!-- مفتاح تبديل وضعية ناقل الحركة W / S -->
+                    <div class="flex items-center gap-3 bg-obsidian px-4 py-2 rounded-xl border border-white/10">
+                        <span class="text-xs text-silverMetal font-bold">وضعية ناقل الحركة 722.6:</span>
+                        <button id="modeWBtn" class="px-3 py-1 rounded-lg text-xs font-extrabold transition-all bg-slateDark text-silverMetal">W (ناعم)</button>
+                        <button id="modeSBtn" class="px-3 py-1 rounded-lg text-xs font-extrabold transition-all bg-royalGold text-obsidian">S (قياسي/رياضي)</button>
+                    </div>
+                </div>
+
+                <!-- لوحة العدادات الكلاسيكية (RPM + السرعة + شاشة المعلومات الرقمية) -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- عداد دورات المحرك RPM -->
+                    <div class="lg:col-span-4 flex flex-col items-center">
+                        <div class="relative w-64 h-64 rounded-full bg-gradient-to-b from-[#171A23] to-[#08090C] border-4 border-silverMetal/40 shadow-inner flex items-center justify-center">
+                            <svg viewBox="0 0 300 300" class="w-full h-full">
+                                <!-- قوس العداد -->
+                                <path d="M 55 220 A 115 115 0 1 1 245 220" fill="none" stroke="#2D3342" stroke-width="10" stroke-linecap="round"/>
+                                <!-- المنطقة الحمراء Redline -->
+                                <path d="M 225 90 A 115 115 0 0 1 245 220" fill="none" stroke="#DC2626" stroke-width="10" stroke-linecap="round"/>
+                                <!-- أرقام RPM -->
+                                <text x="68" y="212" fill="#E5E9F0" font-size="14" font-weight="bold">0</text>
+                                <text x="52" y="155" fill="#E5E9F0" font-size="14" font-weight="bold">1</text>
+                                <text x="68" y="100" fill="#E5E9F0" font-size="14" font-weight="bold">2</text>
+                                <text x="115" y="62" fill="#E5E9F0" font-size="14" font-weight="bold">3</text>
+                                <text x="175" y="62" fill="#E5E9F0" font-size="14" font-weight="bold">4</text>
+                                <text x="220" y="100" fill="#E5E9F0" font-size="14" font-weight="bold">5</text>
+                                <text x="235" y="155" fill="#EF4444" font-size="14" font-weight="bold">6</text>
+                                <text x="218" y="212" fill="#EF4444" font-size="14" font-weight="bold">7</text>
+                                <text x="150" y="105" fill="#9CA3AF" font-size="11" text-anchor="middle">1/min x 1000</text>
+                                <!-- إبرة العداد البرتقالية الكلاسيكية لمرسيدس -->
+                                <g id="rpmNeedle" class="needle-transition" style="transform: rotate(-115deg);">
+                                    <polygon points="147,150 153,150 150,48" fill="#F97316"/>
+                                    <circle cx="150" cy="150" r="14" fill="#1F2430" stroke="#C4CBD6" stroke-width="2"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <span class="mt-3 text-xs font-bold text-silverMetal">عداد دورات المحرك (RPM)</span>
+                    </div>
+
+                    <!-- الشاشة الوسطية الرقمية وأزرار التحكم بالقيادة -->
+                    <div class="lg:col-span-4 flex flex-col items-center justify-center space-y-5">
+                        <!-- شاشة LCD الكهرمانية الكلاسيكية -->
+                        <div class="w-full max-w-xs bg-[#1C1408] border-2 border-silverMetal/30 rounded-2xl p-5 font-mono text-amber-400 shadow-inner">
+                            <div class="flex justify-between text-xs border-b border-amber-500/20 pb-2 mb-3">
+                                <span>TEMP: +24.5°C</span>
+                                <span id="gearDisplay" class="font-bold text-amber-300">GEAR: P</span>
+                            </div>
+                            <div class="text-center py-2">
+                                <div class="text-3xl font-black tracking-widest" id="digitalSpeed">0 km/h</div>
+                                <div class="text-xs text-amber-500/80 mt-1" id="engineStatusText">المحرك في وضع الخمول المستقر</div>
+                            </div>
+                            <div class="flex justify-between text-[11px] border-t border-amber-500/20 pt-2 mt-3 text-amber-500/90">
+                                <span>OIL: 3.0 BAR</span>
+                                <span id="modeDisplayLCD">MODE: S</span>
+                            </div>
+                        </div>
+
+                        <!-- أزرار التفاعل (تشغيل / دعس الوقود / كبح) -->
+                        <div class="flex flex-wrap items-center justify-center gap-3 w-full">
+                            <button id="throttleBtn" class="flex-1 min-w-[140px] py-3.5 px-5 rounded-xl bg-gradient-to-r from-royalGold to-goldHover text-obsidian font-extrabold text-sm shadow-gold-glow active:scale-95 transition-transform select-none">
+                                اضغط باستمرار للتسارع
+                            </button>
+                            <button id="brakeBtn" class="py-3.5 px-5 rounded-xl bg-slateDark border border-red-500/40 text-red-400 hover:bg-red-500/10 font-bold text-sm active:scale-95 transition-transform select-none">
+                                مكابح BAS
+                            </button>
+                        </div>
+                        <p class="text-[11px] text-silverMetal text-center">ملاحظة: اضغط مع الاستمرار على زر التسارع أو استخدم مفتاح المسافة (Space) لرفع عدد الدورات.</p>
+                    </div>
+
+                    <!-- عداد السرعة Speedometer -->
+                    <div class="lg:col-span-4 flex flex-col items-center">
+                        <div class="relative w-64 h-64 rounded-full bg-gradient-to-b from-[#171A23] to-[#08090C] border-4 border-silverMetal/40 shadow-inner flex items-center justify-center">
+                            <svg viewBox="0 0 300 300" class="w-full h-full">
+                                <path d="M 55 220 A 115 115 0 1 1 245 220" fill="none" stroke="#2D3342" stroke-width="10" stroke-linecap="round"/>
+                                <text x="68" y="212" fill="#E5E9F0" font-size="13" font-weight="bold">0</text>
+                                <text x="50" y="155" fill="#E5E9F0" font-size="13" font-weight="bold">40</text>
+                                <text x="68" y="100" fill="#E5E9F0" font-size="13" font-weight="bold">80</text>
+                                <text x="115" y="62" fill="#E5E9F0" font-size="13" font-weight="bold">120</text>
+                                <text x="175" y="62" fill="#E5E9F0" font-size="13" font-weight="bold">160</text>
+                                <text x="218" y="100" fill="#E5E9F0" font-size="13" font-weight="bold">200</text>
+                                <text x="230" y="155" fill="#E5E9F0" font-size="13" font-weight="bold">240</text>
+                                <text x="215" y="212" fill="#D4AF37" font-size="13" font-weight="bold">260</text>
+                                <text x="150" y="105" fill="#9CA3AF" font-size="11" text-anchor="middle">km/h</text>
+                                <!-- إبرة السرعة -->
+                                <g id="speedNeedle" class="needle-transition" style="transform: rotate(-125deg);">
+                                    <polygon points="147,150 153,150 150,48" fill="#F97316"/>
+                                    <circle cx="150" cy="150" r="14" fill="#1F2430" stroke="#C4CBD6" stroke-width="2"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <span class="mt-3 text-xs font-bold text-silverMetal">عداد السرعة الإلكتروني (km/h)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. نموذج استشارة هواة الاقتناء الكلاسيكي -->
+    <section id="consultation" class="py-20 bg-charcoal/70 border-t border-white/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="glass-panel rounded-3xl p-8 sm:p-12 border border-royalGold/30">
+                <div class="text-center mb-8">
+                    <span class="text-royalGold text-sm font-bold tracking-wider">نادي مقتني كلاسيكيات شتوتغارت</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">اطلب استشارة فحص واقتناء لطراز 1997</h2>
+                    <p class="text-silverMetal text-sm mt-2">هل تبحث عن نسخه نظيفة من W140 أو C36 AMG؟ تواصل مع خبرائنا للحصول على قائمة الفحص الفني والتقييم السعري.</p>
+                </div>
+
+                <!-- تنبيه نجاح الإرسال (مخفي افتراضياً) -->
+                <div id="formSuccessBox" class="hidden mb-6 p-4 rounded-2xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 text-sm flex items-center gap-3">
+                    <svg class="w-6 h-6 shrink-0 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                    <span id="formSuccessMsg">تم استلام طلب الاستشارة بنجاح! سيتواصل معك مستشار الكلاسيكيات قريباً.</span>
+                </div>
+
+                <form id="consultationForm" novalidate class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="fullName" class="block text-xs font-bold text-silverLight mb-2">الاسم الكامل *</label>
+                            <input type="text" id="fullName" placeholder="مثال: طارق المنصور" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-royalGold transition-colors">
+                            <p id="nameError" class="hidden text-xs text-red-400 mt-1.5">يرجى إدخال الاسم الكامل (3 أحرف على الأقل).</p>
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-xs font-bold text-silverLight mb-2">البريد الإلكتروني *</label>
+                            <input type="email" id="email" placeholder="name@example.com" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-royalGold transition-colors" dir="ltr">
+                            <p id="emailError" class="hidden text-xs text-red-400 mt-1.5">يرجى إدخال بريد إلكتروني صحيح.</p>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="targetModel" class="block text-xs font-bold text-silverLight mb-2">الطراز المستهدف لعام 1997</label>
+                            <select id="targetModel" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-royalGold">
+                                <option value="S-Class W140 (S500 / S600)">S-Class W140 (S500 / S600 الشبح)</option>
+                                <option value="E-Class W210 (E320 / E420)">E-Class W210 (E320 / E420)</option>
+                                <option value="C-Class W202 (C280 / C36 AMG)">C-Class W202 (C280 / C36 AMG)</option>
+                                <option value="SL-Class R129 (SL500)">SL-Class R129 (SL500 رودستر)</option>
+                                <option value="G-Class W463 (G320)">G-Class W463 (G320)</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="serviceType" class="block text-xs font-bold text-silverLight mb-2">نوع الاستشارة</label>
+                            <select id="serviceType" class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-royalGold">
+                                <option value="تقييم سعر وحالة سيارة قبل الشراء">تقييم سعر وحالة سيارة قبل الشراء</option>
+                                <option value="توفير قطع غيار أصلية وترميم">توفير قطع غيار أصلية وترميم</option>
+                                <option value="استيراد من اليابان أو ألمانيا">استيراد من اليابان أو ألمانيا</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="notes" class="block text-xs font-bold text-silverLight mb-2">ملاحظات إضافية أو رقم الهيكل (VIN) إن وجد *</label>
+                        <textarea id="notes" rows="3" placeholder="اكتب تفاصيل السيارة التي تفكر في اقتنائها أو استفسارك الفني..." class="w-full bg-obsidian border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-royalGold transition-colors"></textarea>
+                        <p id="notesError" class="hidden text-xs text-red-400 mt-1.5">يرجى كتابة تفاصيل استفسارك (10 أحرف على الأقل).</p>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-l from-royalGold to-goldHover text-obsidian font-extrabold text-base shadow-gold-glow hover:opacity-95 transition-opacity">
+                        إرسال طلب الاستشارة الهندسية
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة (Footer) -->
+    <footer class="bg-obsidian border-t border-white/10 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-silverMetal">
+            <div class="flex items-center gap-2.5">
+                <span class="font-extrabold text-white text-sm">مرسيدس-بنز 1997</span>
+                <span>•</span>
+                <span>أرشيف وتوثيق هندسة التسعينيات الكلاسيكية</span>
+            </div>
+            <div>
+                صُمم بشغف لعشاق النجمة الثلاثية الكلاسيكية • جميع الحقوق محفوظة © 2026
+            </div>
+        </div>
+    </footer>
+
+    <!-- النافذة المنبثقة لتفاصيل الطراز (Modal) -->
+    <div id="carModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="relative w-full max-w-2xl bg-charcoal border border-royalGold/40 rounded-3xl p-6 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto">
+            <button id="closeModalBtn" class="absolute top-5 left-5 w-10 h-10 rounded-full bg-slateDark text-silverLight hover:text-royalGold flex items-center justify-center border border-white/10" aria-label="إغلاق">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+            <div id="modalContent">
+                <!-- محتوى النافذة يُحقن برمجياً -->
+            </div>
+        </div>
+    </div>
+
+    <!-- البرمجة التفاعلية المتكاملة -->
+    <script>
+        // 1. قاعدة بيانات طرازات مرسيدس-بنز لعام 1997
+        const mercedesModels1997 = [
+            {
+                id: 'w140',
+                code: 'W140',
+                name: 'S-Class الشبح (S500 / S600)',
+                category: 'luxury',
+                categoryLabel: 'سيدان فاخرة',
+                engine: '6.0L V12 (M120) / 5.0L V8',
+                horsepower: 394,
+                torque: '570 نيوتن.متر',
+                acceleration: '6.6 ثوانٍ',
+                topSpeed: '250 كم/س (محددة إلكترونياً)',
+                transmission: 'أوتوماتيك 5 سرعات (722.6)',
+                luxuryScore: 98,
+                classicValue: '28,000$ - 55,000$',
+                summary: 'قمة الهرم الهندسي لمرسيدس في التسعينيات، اشتهرت بلقب "الشبح" وبعزلها الصوتي الاستثنائي وأبوابها ذات الإغلاق الهيدروليكي.',
+                history: 'طُرح طراز W140 بعد استثمار هندسي تجاوز مليار دولار ليكون المعيار المطلق للفخامة. في عام 1997 حصلت السيارة على تحديثات تقنية شملت نظام مساعد الفرامل BAS، ونظام الثبات ESP، وحساسات الركن بالموجات فوق الصوتية (Parktronic).',
+                highlights: ['زجاج مزدوج عازل للصوت والحرارة', 'أبواب وصندوق أمتعة بإغلاق شفط هيدروليكي', 'نظام تعليق متكيف ADS اختياري', 'محرك M120 V12 الشهير بسلاسته الفائقة'],
+                svgPath: 'M30 115 L35 95 Q42 84 65 80 L130 73 L175 42 Q195 34 235 34 L315 36 Q342 38 362 70 L405 78 Q422 82 425 98 L425 115'
+            },
+            {
+                id: 'w210',
+                code: 'W210',
+                name: 'E-Class العيون الأربعة (E320 / E420)',
+                category: 'luxury',
+                categoryLabel: 'سيدان فاخرة',
+                engine: '3.2L I6/V6 أو 4.2L V8 (M119)',
+                horsepower: 279,
+                torque: '400 نيوتن.متر',
+                acceleration: '7.0 ثوانٍ',
+                topSpeed: '250 كم/س',
+                transmission: 'أوتوماتيك 5 سرعات إلكتروني',
+                luxuryScore: 86,
+                classicValue: '12,000$ - 22,000$',
+                summary: 'نقطة تحول تصميمية جريئة بفضل المصابيح الأمامية البيضاوية المزدوجة التي منحت مرسيدس هوية بصرية جديدة كلياً.',
+                history: 'حقق جيل W210 جائزة التصميم العالمي بفضل خطوطه الانسيابية التي خفضت معامل السحب إلى 0.27. في عام 1997 شهد الطراز انتقالاً تاريخياً من محركات 6 أسطوانات المتتالية إلى محركات V6 الجديدة M112، بالإضافة إلى توفر طراز E420 القوي.',
+                highlights: ['تصميم المصابيح البيضاوية المزدوجة الأيقوني', 'معامل انسيابية هوائية رائد (0.27 Cd)', 'وسائد هوائية جانبية قياسية في الأبواب', 'نظام توجيه بجريدة مسننة لتعزيز دقة القيادة'],
+                svgPath: 'M35 115 L40 96 Q48 86 70 82 L132 74 L178 44 Q198 37 235 37 L308 39 Q335 42 355 72 L402 80 Q418 84 420 100 L420 115'
+            },
+            {
+                id: 'w202',
+                code: 'W202',
+                name: 'C-Class الرياضية (C280 / C36 AMG)',
+                category: 'sport',
+                categoryLabel: 'رياضية & AMG',
+                engine: '3.6L AMG I6 معدل يدوياً',
+                horsepower: 280,
+                torque: '385 نيوتن.متر',
+                acceleration: '6.7 ثوانٍ',
+                topSpeed: '250 كم/س',
+                transmission: 'أوتوماتيك 5 سرعات (1997)',
+                luxuryScore: 80,
+                classicValue: '18,000$ - 34,000$',
+                summary: 'أول ثمرة تعاون رسمي مشترك بين مرسيدس-بنز وشركة AMG، تجمع بين الرشاقة المدمجة والأداء الرياضي الخالص.',
+                history: 'تُعد C36 AMG لعام 1997 نسخة مميزة للغاية لهواة الجمع لأنها حصلت في هذا العام تحديداً على ناقل الحركة الأوتوماتيكي الإلكتروني ذي الـ 5 سرعات بدلاً من 4 سرعات، مما حسّن التسارع واستهلاك الوقود بشكل ملحوظ.',
+                highlights: ['أول سيارة تحمل شعار AMG رسمياً في صالات العرض', 'مكابح مستعارة من طرازي SL600 و E500', 'تجميع يدوي للمحرك في مقر أفالترباخ', 'ثبات استثنائي في المنعطفات بفضل نظام التعليق الرياضي'],
+                svgPath: 'M40 115 L45 97 Q52 88 72 84 L130 76 L174 47 Q192 40 228 40 L296 42 Q322 45 342 74 L392 82 Q408 86 410 101 L410 115'
+            },
+            {
+                id: 'r129',
+                code: 'R129',
+                name: 'SL-Class الرودستر (SL500)',
+                category: 'sport',
+                categoryLabel: 'رياضية & AMG',
+                engine: '5.0L V8 (M119) 32 صماماً',
+                horsepower: 320,
+                torque: '470 نيوتن.متر',
+                acceleration: '6.5 ثوانٍ',
+                topSpeed: '250 كم/س',
+                transmission: 'أوتوماتيك 5 سرعات إلكتروني',
+                luxuryScore: 93,
+                classicValue: '24,000$ - 42,000$',
+                summary: 'تحفة المصمم الأسطوري برونو ساكو؛ سيارة مكشوفة تجمع بين أناقة الكوبيه وسحر القيادة تحت السماء المفتوحة.',
+                history: 'تُعتبر R129 SL500 موديل 1997 من أكثر السنوات المطلوبة لهواة الاقتناء، حيث جمعت بين محرك M119 V8 الأسطوري ذي الاعتمادية العالية وبين التحديثات الشكلية والتقنية الحديثة مثل مصابيح الزينون ونظام الثبات.',
+                highlights: ['قوس حماية أوتوماتيكي يرتفع في 0.3 ثانية عند الخطر', 'سقف قماشي هيدروليكي بالكامل مع سقف صلب قابل للتركيب', 'تصميم خالٍ من الشيخوخة بتوقيع برونو ساكو', 'مقاعد مزودة بأحزمة أمان مدمجة لراحة فائقة'],
+                svgPath: 'M35 115 L40 96 Q48 88 72 85 L145 82 L182 54 Q195 48 225 48 L272 50 Q288 54 302 82 L398 86 Q415 90 418 103 L418 115'
+            },
+            {
+                id: 'w463',
+                code: 'W463',
+                name: 'G-Class الأسطورة (G320)',
+                category: 'suv',
+                categoryLabel: 'دفع رباعي',
+                engine: '3.2L I6 / V6 (M104 / M112)',
+                horsepower: 215,
+                torque: '300 نيوتن.متر',
+                acceleration: '10.9 ثوانٍ',
+                topSpeed: '175 كم/س',
+                transmission: 'أوتوماتيك 5 سرعات مع دبل ثقيل',
+                luxuryScore: 85,
+                classicValue: '45,000$ - 75,000$',
+                summary: 'أيقونة الطرق الوعرة التي لا تقهر؛ هيكل صندوقي صلب يجمع بين القدرات العسكرية والفخامة المترفة من الداخل.',
+                history: 'في عام 1997 واصلت الفئة G (طراز W463) ترسيخ مكانتها كسيارة الدفع الرباعي الأفخم في العالم، مع نظام دفع رباعي دائم وثلاثة أقفال تفاضلية (Differential Locks) تجعلها قادرة على اجتياز أصعب التضاريس.',
+                highlights: ['ثلاثة أقفال تفاضلية (أمامي، وسطي، خلفي) بنسبة 100%', 'تجميع يدوي في مصنع غراتس بالنمسا', 'مقصورة مزينة بخشب الجوز الفاخر والجلد الطبيعي', 'احتفاظ استثنائي بالقيمة السوقية كسيارة كلاسيكية نادرة'],
+                svgPath: 'M55 115 L55 52 Q55 42 68 42 L265 42 Q278 42 285 55 L302 80 L385 83 Q398 85 398 100 L398 115'
+            }
+        ];
+
+        // 2. عرض البطاقات والفلترة التفاعلية
+        const modelsGrid = document.getElementById('modelsGrid');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+
+        function renderModels(filterCategory = 'all') {
+            modelsGrid.innerHTML = '';
+            const filtered = filterCategory === 'all' 
+                ? mercedesModels1997 
+                : mercedesModels1997.filter(car => car.category === filterCategory);
+
+            filtered.forEach(car => {
+                const card = document.createElement('div');
+                card.className = 'glass-panel rounded-3xl p-6 border border-white/10 hover:border-royalGold/50 transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1';
+                card.innerHTML = `
+                    <div>
+                        <!-- رأس البطاقة -->
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-royalGold/15 text-royalGold border border-royalGold/30">${car.categoryLabel}</span>
+                            <span class="font-mono text-xs font-extrabold text-silverMetal bg-obsidian px-3 py-1 rounded-lg border border-white/10">${car.code}</span>
+                        </div>
+
+                        <!-- رسم توضيحي مصغر للهيكل -->
+                        <div class="my-4 py-4 px-2 rounded-2xl bg-obsidian/70 border border-white/5 flex items-center justify-center">
+                            <svg viewBox="0 0 460 145" class="w-full h-24">
+                                <line x1="20" y1="132" x2="440" y2="132" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="1.5"/>
+                                <path d="${car.svgPath}" fill="none" stroke="#E5E9F0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" class="group-hover:stroke-royalGold transition-colors"/>
+                                <circle cx="105" cy="115" r="20" fill="#12151C" stroke="#C4CBD6" stroke-width="2.5"/>
+                                <circle cx="105" cy="115" r="8" fill="#D4AF37"/>
+                                <circle cx="355" cy="115" r="20" fill="#12151C" stroke="#C4CBD6" stroke-width="2.5"/>
+                                <circle cx="355" cy="115" r="8" fill="#D4AF37"/>
+                            </svg>
+                        </div>
+
+                        <h3 class="text-xl font-extrabold text-white group-hover:text-royalGold transition-colors">${car.name}</h3>
+                        <p class="text-xs text-silverMetal mt-2 leading-relaxed line-clamp-2">${car.summary}</p>
+
+                        <!-- المواصفات السريعة -->
+                        <div class="grid grid-cols-2 gap-2.5 my-5 pt-4 border-t border-white/10 text-xs">
+                            <div class="bg-obsidian/60 p-2.5 rounded-xl">
+                                <span class="block text-silverMetal text-[11px]">القوة الحصانية</span>
+                                <span class="font-extrabold text-white">${car.horsepower} حصان</span>
+                            </div>
+                            <div class="bg-obsidian/60 p-2.5 rounded-xl">
+                                <span class="block text-silverMetal text-[11px]">التسارع 0-100</span>
+                                <span class="font-extrabold text-royalGold">${car.acceleration}</span>
+                            </div>
+                            <div class="col-span-2 bg-obsidian/60 p-2.5 rounded-xl flex justify-between items-center">
+                                <span class="text-silverMetal text-[11px]">المحرك:</span>
+                                <span class="font-bold text-silverLight" dir="ltr">${car.engine}</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button onclick="openCarModal('${car.id}')" class="w-full py-3 rounded-xl bg-slateDark hover:bg-royalGold text-white hover:text-obsidian font-bold text-sm border border-white/10 hover:border-royalGold transition-all flex items-center justify-center gap-2">
+                        <span>تفاصيل الطراز الهندسية</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                        </svg>
+                    </button>
+                `;
+                modelsGrid.appendChild(card);
+            });
+        }
+
+        // تفعيل أزرار الفلترة
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-royalGold', 'text-obsidian');
+                    b.classList.add('bg-slateDark', 'text-silverLight');
+                });
+                btn.classList.remove('bg-slateDark', 'text-silverLight');
+                btn.classList.add('bg-royalGold', 'text-obsidian');
+                renderModels(btn.dataset.filter);
+            });
+        });
+
+        // 3. النافذة المنبثقة لتفاصيل الطراز (Modal)
+        const carModal = document.getElementById('carModal');
+        const modalContent = document.getElementById('modalContent');
+        const closeModalBtn = document.getElementById('closeModalBtn');
+
+        function openCarModal(carId) {
+            const car = mercedesModels1997.find(c => c.id === carId);
+            if (!car) return;
+
+            modalContent.innerHTML = `
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-royalGold/20 text-royalGold">${car.categoryLabel}</span>
+                            <span class="font-mono text-xs text-silverMetal">كود الهيكل: ${car.code}</span>
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-black text-white">${car.name}</h3>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-obsidian border border-white/10">
+                        <h4 class="text-sm font-bold text-royalGold mb-2">الخلفية التاريخية لعام 1997</h4>
+                        <p class="text-sm text-silverLight leading-relaxed">${car.history}</p>
+                    </div>
+
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-xs">
+                        <div class="p-3 rounded-xl bg-slateDark/80 border border-white/5">
+                            <span class="block text-silverMetal mb-1">المحرك</span>
+                            <span class="font-bold text-white" dir="ltr">${car.engine}</span>
+                        </div>
+                        <div class="p-3 rounded-xl bg-slateDark/80 border border-white/5">
+                            <span class="block text-silverMetal mb-1">القوة والعزم</span>
+                            <span class="font-bold text-royalGold">${car.horsepower} حصان / ${car.torque}</span>
+                        </div>
+                        <div class="p-3 rounded-xl bg-slateDark/80 border border-white/5">
+                            <span class="block text-silverMetal mb-1">السرعة القصوى</span>
+                            <span class="font-bold text-white">${car.topSpeed}</span>
+                        </div>
+                        <div class="p-3 rounded-xl bg-slateDark/80 border border-white/5">
+                            <span class="block text-silverMetal mb-1">ناقل الحركة</span>
+                            <span class="font-bold text-white">${car.transmission}</span>
+                        </div>
+                        <div class="p-3 rounded-xl bg-slateDark/80 border border-white/5 col-span-2">
+                            <span class="block text-silverMetal mb-1">القيمة التقديرية لهواة الاقتناء اليوم</span>
+                            <span class="font-extrabold text-emerald-400 text-sm">${car.classicValue}</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="text-sm font-bold text-white mb-3">أبرز التجهيزات الهندسية:</h4>
+                        <ul class="space-y-2">
+                            ${car.highlights.map(item => `
+                                <li class="flex items-center gap-2.5 text-sm text-silverMetal">
+                                    <span class="w-2 h-2 rounded-full bg-royalGold shrink-0"></span>
+                                    <span>${item}</span>
+                                </li>
+                            `).join('')}
+                        </ul>
+                    </div>
+                </div>
+            `;
+
+            carModal.classList.remove('hidden');
+            carModal.classList.add('flex');
+        }
+
+        closeModalBtn.addEventListener('click', () => {
+            carModal.classList.add('hidden');
+            carModal.classList.remove('flex');
+        });
+
+        carModal.addEventListener('click', (e) => {
+            if (e.target === carModal) {
+                carModal.classList.add('hidden');
+                carModal.classList.remove('flex');
+            }
+        });
+
+        // 4. أداة المقارنة التفاعلية (Interactive Comparison Tool)
+        const carSelectA = document.getElementById('carSelectA');
+        const carSelectB = document.getElementById('carSelectB');
+        const comparisonResult = document.getElementById('comparisonResult');
+
+        function initComparisonSelects() {
+            mercedesModels1997.forEach((car, index) => {
+                const optA = new Option(`${car.name} (${car.code})`, car.id);
+                const optB = new Option(`${car.name} (${car.code})`, car.id);
+                carSelectA.add(optA);
+                carSelectB.add(optB);
+            });
+            carSelectA.value = 'w140';
+            carSelectB.value = 'w202';
+            updateComparison();
+        }
+
+        function updateComparison() {
+            const carA = mercedesModels1997.find(c => c.id === carSelectA.value);
+            const carB = mercedesModels1997.find(c => c.id === carSelectB.value);
+            if (!carA || !carB) return;
+
+            const maxHp = 420;
+            const hpPctA = Math.min(100, Math.round((carA.horsepower / maxHp) * 100));
+            const hpPctB = Math.min(100, Math.round((carB.horsepower / maxHp) * 100));
+
+            comparisonResult.innerHTML = `
+                <!-- شريط مقارنة القوة الحصانية -->
+                <div class="bg-obsidian/60 p-5 rounded-2xl border border-white/5">
+                    <div class="text-center text-xs font-bold text-silverMetal mb-3">القوة الحصانية (Horsepower)</div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-center">
+                        <div>
+                            <div class="flex justify-between text-sm font-bold mb-1.5">
+                                <span class="text-white">${carA.code}</span>
+                                <span class="text-royalGold">${carA.horsepower} حصان</span>
+                            </div>
+                            <div class="w-full h-3 bg-slateDark rounded-full overflow-hidden">
+                                <div class="h-full bg-royalGold rounded-full transition-all duration-500" style="width: ${hpPctA}%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm font-bold mb-1.5">
+                                <span class="text-white">${carB.code}</span>
+                                <span class="text-silverLight">${carB.horsepower} حصان</span>
+                            </div>
+                            <div class="w-full h-3 bg-slateDark rounded-full overflow-hidden">
+                                <div class="h-full bg-silverMetal rounded-full transition-all duration-500" style="width: ${hpPctB}%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- شريط مقارنة مؤشر الفخامة والراحة -->
+                <div class="bg-obsidian/60 p-5 rounded-2xl border border-white/5">
+                    <div class="text-center text-xs font-bold text-silverMetal mb-3">مؤشر الفخامة والعزل الصوتي (%)</div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-center">
+                        <div>
+                            <div class="flex justify-between text-sm font-bold mb-1.5">
+                                <span class="text-white">${carA.code}</span>
+                                <span class="text-royalGold">${carA.luxuryScore}%</span>
+                            </div>
+                            <div class="w-full h-3 bg-slateDark rounded-full overflow-hidden">
+                                <div class="h-full bg-royalGold rounded-full transition-all duration-500" style="width: ${carA.luxuryScore}%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm font-bold mb-1.5">
+                                <span class="text-white">${carB.code}</span>
+                                <span class="text-silverLight">${carB.luxuryScore}%</span>
+                            </div>
+                            <div class="w-full h-3 bg-slateDark rounded-full overflow-hidden">
+                                <div class="h-full bg-silverMetal rounded-full transition-all duration-500" style="width: ${carB.luxuryScore}%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- جدول المواصفات التفصيلي -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm text-right border-collapse">
+                        <thead>
+                            <tr class="border-b border-white/10 text-silverMetal text-xs">
+                                <th class="py-3 px-4">المعيار الهندسي</th>
+                                <th class="py-3 px-4 text-royalGold font-extrabold">${carA.name}</th>
+                                <th class="py-3 px-4 text-white font-extrabold">${carB.name}</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-white/5">
+                            <tr>
+                                <td class="py-3.5 px-4 text-silverMetal">سعة ونوع المحرك</td>
+                                <td class="py-3.5 px-4 font-bold text-white" dir="ltr">${carA.engine}</td>
+                                <td class="py-3.5 px-4 font-bold text-white" dir="ltr">${carB.engine}</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3.5 px-4 text-silverMetal">عزم الدوران</td>
+                                <td class="py-3.5 px-4 font-bold text-royalGold">${carA.torque}</td>
+                                <td class="py-3.5 px-4 font-bold text-silverLight">${carB.torque}</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3.5 px-4 text-silverMetal">التسارع (0 - 100 كم/س)</td>
+                                <td class="py-3.5 px-4 font-bold text-white">${carA.acceleration}</td>
+                                <td class="py-3.5 px-4 font-bold text-white">${carB.acceleration}</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3.5 px-4 text-silverMetal">السعر التقديري للكلاسيكيات</td>
+                                <td class="py-3.5 px-4 font-extrabold text-emerald-400">${carA.classicValue}</td>
+                                <td class="py-3.5 px-4 font-extrabold text-emerald-400">${carB.classicValue}</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            `;
+        }
+
+        carSelectA.addEventListener('change', updateComparison);
+        carSelectB.addEventListener('change', updateComparison);
+
+        // 5. محاكي مقصورة القيادة وعدادات VDO التفاعلي
+        const rpmNeedle = document.getElementById('rpmNeedle');
+        const speedNeedle = document.getElementById('speedNeedle');
+        const digitalSpeed = document.getElementById('digitalSpeed');
+        const gearDisplay = document.getElementById('gearDisplay');
+        const engineStatusText = document.getElementById('engineStatusText');
+        const modeDisplayLCD = document.getElementById('modeDisplayLCD');
+        const throttleBtn = document.getElementById('throttleBtn');
+        const brakeBtn = document.getElementById('brakeBtn');
+        const modeWBtn = document.getElementById('modeWBtn');
+        const modeSBtn = document.getElementById('modeSBtn');
+        const simEngineSelect = document.getElementById('simEngineSelect');
+
+        let currentRPM = 750;
+        let currentSpeed = 0;
+        let isAccelerating = false;
+        let isBraking = false;
+        let driveMode = 'S'; // 'S' or 'W'
+
+        const engineProfiles = {
+            s600: { maxSpeed: 250, accelRate: 2.4, idleRPM: 650, label: 'محرك M120 V12 يعمل بنعومة فائقة' },
+            c36:  { maxSpeed: 250, accelRate: 2.3, idleRPM: 800, label: 'محرك AMG 3.6 جاهز للانطلاق الرياضي' },
+            e320: { maxSpeed: 238, accelRate: 1.8, idleRPM: 750, label: 'محرك E320 متوازن واقتصادي' }
+        };
+
+        modeWBtn.addEventListener('click', () => {
+            driveMode = 'W';
+            modeWBtn.className = 'px-3 py-1 rounded-lg text-xs font-extrabold transition-all bg-royalGold text-obsidian';
+            modeSBtn.className = 'px-3 py-1 rounded-lg text-xs font-extrabold transition-all bg-slateDark text-silverMetal';
+            modeDisplayLCD.textContent = 'MODE: W (WINTER)';
+        });
+
+        modeSBtn.addEventListener('click', () => {
+            driveMode = 'S';
+            modeSBtn.className = 'px-3 py-1 rounded-lg text-xs font-extrabold transition-all bg-royalGold text-obsidian';
+            modeWBtn.className = 'px-3 py-1 rounded-lg text-xs font-extrabold transition-all bg-slateDark text-silverMetal';
+            modeDisplayLCD.textContent = 'MODE: S (STANDARD)';
+        });
+
+        // أحداث الضغط بالماوس واللمس ولوحة المفاتيح
+        const startAccel = (e) => { e.preventDefault(); isAccelerating = true; };
+        const stopAccel = () => { isAccelerating = false; };
+        const startBrake = (e) => { e.preventDefault(); isBraking = true; };
+        const stopBrake = () => { isBraking = false; };
+
+        throttleBtn.addEventListener('mousedown', startAccel);
+        throttleBtn.addEventListener('touchstart', startAccel);
+        window.addEventListener('mouseup', stopAccel);
+        window.addEventListener('touchend', stopAccel);
+
+        brakeBtn.addEventListener('mousedown', startBrake);
+        brakeBtn.addEventListener('touchstart', startBrake);
+        brakeBtn.addEventListener('mouseup', stopBrake);
+        brakeBtn.addEventListener('touchend', stopBrake);
+
+        window.addEventListener('keydown', (e) => {
+            if (e.code === 'Space' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
+                e.preventDefault();
+                isAccelerating = true;
+            }
+        });
+        window.addEventListener('keyup', (e) => {
+            if (e.code === 'Space') isAccelerating = false;
+        });
+
+        function updateCockpitLoop() {
+            const profile = engineProfiles[simEngineSelect.value];
+            const modeMultiplier = driveMode === 'S' ? 1.15 : 0.85;
+
+            if (isAccelerating && !isBraking) {
+                currentSpeed = Math.min(profile.maxSpeed, currentSpeed + (profile.accelRate * modeMultiplier * 0.35));
+                const targetRPM = driveMode === 'S' ? 6200 : 4400;
+                currentRPM += (targetRPM - currentRPM) * 0.08;
+                engineStatusText.textContent = driveMode === 'S' ? 'تسارع رياضي نشط • نقلات سريعة' : 'تسارع ناعم ومريح (وضعية W)';
+            } else if (isBraking) {
+                currentSpeed = Math.max(0, currentSpeed - 4.2);
+                currentRPM += (profile.idleRPM - currentRPM) * 0.15;
+                engineStatusText.textContent = 'تفعيل نظام مساعد الفرامل BAS!';
+            } else {
+                currentSpeed = Math.max(0, currentSpeed - 0.65);
+                const cruisingRPM = currentSpeed > 5 ? profile.idleRPM + (currentSpeed * 16) : profile.idleRPM;
+                currentRPM += (cruisingRPM - currentRPM) * 0.08;
+                if (currentSpeed < 2) {
+                    engineStatusText.textContent = profile.label;
+                }
+            }
+
+            // تحديد الترس الحالي في ناقل 5G-Tronic
+            let gear = 'P';
+            if (currentSpeed > 1 && currentSpeed < 45) gear = driveMode === 'W' ? 'D2' : 'D1';
+            else if (currentSpeed >= 45 && currentSpeed < 90) gear = 'D2';
+            else if (currentSpeed >= 90 && currentSpeed < 140) gear = 'D3';
+            else if (currentSpeed >= 140 && currentSpeed < 190) gear = 'D4';
+            else if (currentSpeed >= 190) gear = 'D5';
+
+            // تحويل القيم إلى زوايا دوران للإبر
+            const rpmAngle = -125 + ((currentRPM / 7000) * 250);
+            const speedAngle = -125 + ((currentSpeed / 260) * 250);
+
+            rpmNeedle.style.transform = `rotate(${rpmAngle}deg)`;
+            speedNeedle.style.transform = `rotate(${speedAngle}deg)`;
+            digitalSpeed.textContent = `${Math.round(currentSpeed)} km/h`;
+            gearDisplay.textContent = `GEAR: ${gear}`;
+
+            requestAnimationFrame(updateCockpitLoop);
+        }
+
+        // 6. التحقق الفوري من نموذج الاستشارة
+        const consultationForm = document.getElementById('consultationForm');
+        const fullNameInput = document.getElementById('fullName');
+        const emailInput = document.getElementById('email');
+        const notesInput = document.getElementById('notes');
+        const formSuccessBox = document.getElementById('formSuccessBox');
+
+        consultationForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            let isValid = true;
+
+            // التحقق من الاسم
+            if (fullNameInput.value.trim().length < 3) {
+                document.getElementById('nameError').classList.remove('hidden');
+                isValid = false;
+            } else {
+                document.getElementById('nameError').classList.add('hidden');
+            }
+
+            // التحقق من البريد الإلكتروني
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(emailInput.value.trim())) {
+                document.getElementById('emailError').classList.remove('hidden');
+                isValid = false;
+            } else {
+                document.getElementById('emailError').classList.add('hidden');
+            }
+
+            // التحقق من الملاحظات
+            if (notesInput.value.trim().length < 10) {
+                document.getElementById('notesError').classList.remove('hidden');
+                isValid = false;
+            } else {
+                document.getElementById('notesError').classList.add('hidden');
+            }
+
+            if (isValid) {
+                const selectedModel = document.getElementById('targetModel').value;
+                document.getElementById('formSuccessMsg').textContent = `شكراً لك يا ${fullNameInput.value.trim()}! تم تسجيل طلب الاستشارة الخاص بطراز (${selectedModel}) وسنتواصل معك عبر البريد الإلكتروني قريباً.`;
+                formSuccessBox.classList.remove('hidden');
+                consultationForm.reset();
+            }
+        });
+
+        // قائمة الجوال التفاعلية
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // تهيئة الصفحة عند التحميل
+        window.addEventListener('DOMContentLoaded', () => {
+            renderModels('all');
+            initComparisonSelects();
+            requestAnimationFrame(updateCockpitLoop);
+        });
+    </script>
+</body>
+</html>
